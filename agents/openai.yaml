@@ -1,0 +1,4 @@
+interface:
+  display_name: "会话接力"
+  short_description: "保存对话原文，在新窗口或其他智能体里从上次停下的地方继续"
+  default_prompt: "请用 $chat-relay 恢复我指定的会话存档，接着上次的话题聊。"
